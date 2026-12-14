@@ -1,5 +1,5 @@
 # Digital Chokro
-**Enterprise Web & Mobile Solutions | Open-Source Tooling | AI Integrations**
+**Engineering-first studio in Dhaka — websites, business software, and privacy-first AI for SMEs**
 
 We are a software engineering organization specializing in robust digital products, custom internal tooling, and scalable full-stack applications. We bridge the gap between creative product design and cutting-edge software engineering.
 
@@ -65,22 +65,17 @@ graph TD
 - **Enterprise Features**: Real-time Server-Sent Events (SSE) row streaming, dynamic AST multi-tenant scoping (WooCommerce/Dokan), AST SQL injection prevention.
 - **Web & Framework Ready**: Drop-in adapters for Next.js App Router, Express, Fastify, Hono, and WordPress.
 
-#### 🎨 [@digitalchokro/tokens](https://github.com/digitalchokro/design-tokens)
-> Canonical Design Tokens specification conforming to the Design Tokens Community Group (DTCG) standard.
-- Multi-target compiler exporting pure JSON, CSS Custom Properties (`:root` & `.dark`), Tailwind CSS v3 presets, CommonJS, and ES Modules with full TypeScript declarations.
-- Powers unified brand palettes, typography, spacing, and elevation across React, SvelteKit 5, Vue 3, and Flutter apps.
-
-#### 🛡️ [dcNAS](https://github.com/digitalchokro/dcnas)
-> Private, self-hosted network-attached storage appliance with offline edge AI runtime.
-- High-throughput Samba SMB3 file serving, automated Cloudflare R2 backup snapshots via atomic `VACUUM INTO`, and kernel memory optimization via `zswap` with `zstd` compression.
-
 ---
 
 ### Connect With Us
 - **Website:** [digitalchokro.com](https://digitalchokro.com)
 - **LinkedIn:** [linkedin.com/company/digitalchokro](https://www.linkedin.com/company/digitalchokro)
 - **Facebook:** [facebook.com/digitalchokro](https://facebook.com/digitalchokro)
-- **X (Twitter):** [@digitalchokro](https://x.com/digitalchokro)
+- **X:** [@digitalchokro](https://x.com/digitalchokro)
+- **Instagram:** [@digitalchokro](https://www.instagram.com/digitalchokro)
+- **TikTok:** [@digital.chokro](https://www.tiktok.com/@digital.chokro)
+- **Threads:** [@digitalchokro](https://www.threads.com/@digitalchokro)
+- **YouTube:** [@digitalchokro](https://youtube.com/@digitalchokro)
 - **Contact:** hello@digitalchokro.com
 - **Lead Engineer:** [Nur Mohammad](https://github.com/imnurmohammad-me)
 
